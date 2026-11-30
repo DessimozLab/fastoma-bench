@@ -8206,5 +8206,23 @@
       "step": "omamer",
       "fastoma_commit": "d57c914d03d31fc30c59b8281693edcbf14bdedf"
     }
+  },
+  {
+    "timestamp": "2026-11-30T09:10:10.597295+00:00",
+    "dataset": "ds02",
+    "host": "runnervm3lb7s",
+    "env": {
+      "python": "3.12.16",
+      "docker_image": "dessimozlab/fastoma:dev"
+    },
+    "step": "omamer",
+    "metrics": {
+      "user_sec": 3.14,
+      "sys_sec": 0.46,
+      "max_rss_kb": 191988,
+      "elapsed_sec": 3.28,
+      "step": "omamer",
+      "fastoma_commit": "d57c914d03d31fc30c59b8281693edcbf14bdedf"
+    }
   }
 ]
